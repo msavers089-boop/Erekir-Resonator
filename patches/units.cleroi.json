@@ -1,0 +1,10 @@
+{
+  "name": "Erekir Resonator - Unit Rework",
+  "unit": {
+    "cleroi": {
+      "health": 1690,
+      "armor": 5,
+      "speed": 1.3
+    }
+  }
+}

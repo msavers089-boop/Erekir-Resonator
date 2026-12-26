@@ -1,0 +1,14 @@
+{
+  "name": "Erekir Resonator - Block Health Rework",
+  "block.beryllium-wall.health": 1090,
+  "block.beryllium-wall-large.health": 3960,
+  "block.tungsten-wall.health": 1100,
+  "block.tungsten-wall-large.health": 4580,
+  "block.blast-door.health": 1050,
+  "block.core-bastion.health": 6980,
+  "block.core-citadel.health": 98000,
+  "block.core-acropolis.health": 128000,
+  "block.rupture.reload": 25,
+  "block.flame.shootType.damage": 160,
+  "block.flame.range": 50
+}

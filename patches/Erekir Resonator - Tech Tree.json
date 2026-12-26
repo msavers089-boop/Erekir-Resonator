@@ -1,0 +1,12 @@
+{
+  "name": "Erekir Resonator - Tech Tree",
+  "block.heat-reactor.research": {
+    "parent": "slag-heater",
+    "requirements": [
+      "beryllium/250",
+      "tungsten/150",
+      "graphite/200",
+      "thorium/200"
+    ]
+  }
+}
