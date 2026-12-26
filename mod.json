@@ -1,0 +1,9 @@
+{
+  "name": "Erekir-Resonator-MLS29DG",
+  "displayName": "Erekir Resonator",
+  "author": "MSAVERS",
+  "description": "This mod improves and modifies the mechanics on the planet Erekir, ranging from unit attacks to entire resource production systems.\nВНИМАНИЕ!!!\nэтот мод изменяет слишком много вещей,поэтому если при:потери сектора,нарушение производства и обороны и тд автор не несёт ответственность за свой мод,имейте в виду!!",
+  "version": "0.8",
+  "minGameVersion": "160.4",
+  "hidden": false
+}
