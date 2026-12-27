@@ -4,14 +4,14 @@
     "obviate": {
       "health": 1490,
       "armor": 8,
-      "speed": 2.2,
+      "speed": 2.5,
       "weapons": {
         "0": {
           "reload": 160,
           "bullet": {
-            "damage": 135,
-            "range": 460
-          }
+            "damage": 135
+          },
+          "range": 460
         }
       }
     }

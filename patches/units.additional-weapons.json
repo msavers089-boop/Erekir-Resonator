@@ -55,20 +55,20 @@
     "name": "stell-weapon",
     "shootSound": "shootStell",
     "layerOffset": 0,
-    "reload": 15,
+    "reload": 20,
     "shootY": 4.5,
     "recoil": 1,
     "recoilTime": 10,
     "rotate": true,
     "rotateSpeed": 2.2,
     "mirror": false,
-    "x": -12,
+    "x": -16,
     "y": -0.75,
     "heatColor": "f9350f",
     "cooldownTime": 30,
     "bullet": {
       "type": "BasicBulletType",
-      "speed": 1,
+      "speed": 5,
       "damage": 12,
       "sprite": "missile-large",
       "smokeEffect": "shootBigSmoke",
@@ -85,7 +85,7 @@
       "trailLength": 5,
       "despawnEffect": "hitBulletColor",
       "hitEffect": "hitBulletColor",
-      "range": 19000
+      "range": 10
     }
   },
   "unit.quell.weapons.+": {
