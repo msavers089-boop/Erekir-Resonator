@@ -2,7 +2,10 @@
   "name": "Erekir Resonator - Hidden Content & Fissile Matter Ammo",
   "block": {
     "heat-reactor": {
-      "buildVisibility": "shown"
+      "buildVisibility": "shown",
+      "research": {
+        "parent": "slag-heater"
+      }
     },
     "breach": {
       "ammoTypes": {
@@ -57,7 +60,7 @@
         "fissile-matter": {
           "type": "ArtilleryBulletType",
           "speed": 2.5,
-          "damage": 90,
+          "damage": 390,
           "ammoMultiplier": 1,
           "width": 17,
           "height": 19,

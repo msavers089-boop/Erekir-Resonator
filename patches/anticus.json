@@ -1,0 +1,36 @@
+{
+  "unit": {
+    "anthicus": {
+      "abilities.+": [
+        {
+          "type": "ShieldArcAbility",
+          "region": "tecta-shield",
+          "radius": 45,
+          "angle": 82,
+          "regen": 0.75,
+          "cooldown": 480,
+          "max": 2500,
+          "x": 13,
+          "y": 0,
+          "width": 8,
+          "whenShooting": false,
+          "chanceDeflect": 1
+        },
+        {
+          "type": "ShieldArcAbility",
+          "region": "tecta-shield",
+          "radius": 45,
+          "angle": 82,
+          "regen": 0.75,
+          "cooldown": 480,
+          "max": 2500,
+          "x": -13,
+          "y": 0,
+          "width": 8,
+          "whenShooting": false,
+          "chanceDeflect": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "block": {
+    "arc-furnace": {
+      "consumes": {
+        "remove": "items",
+        "items": [
+          "graphite/2",
+          "sand/4"
+        ]
+      },
+      "outputItem": {
+        "items": {
+          "item": "silicon/4"
+        }
+      }
+    }
+  }
+}

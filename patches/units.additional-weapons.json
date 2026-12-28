@@ -61,7 +61,7 @@
     "recoilTime": 10,
     "rotate": true,
     "rotateSpeed": 2.2,
-    "mirror": false,
+    "mirror": true,
     "x": -16,
     "y": -0.75,
     "heatColor": "f9350f",
@@ -69,7 +69,7 @@
     "bullet": {
       "type": "BasicBulletType",
       "speed": 5,
-      "damage": 12,
+      "damage": 23,
       "sprite": "missile-large",
       "smokeEffect": "shootBigSmoke",
       "shootEffect": "shootBigColor",
@@ -85,7 +85,7 @@
       "trailLength": 5,
       "despawnEffect": "hitBulletColor",
       "hitEffect": "hitBulletColor",
-      "range": 10
+      "range": 7
     }
   },
   "unit.quell.weapons.+": {

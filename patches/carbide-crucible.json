@@ -1,0 +1,25 @@
+{
+  "block": {
+    "carbide-crucible": {
+      "consumes": {
+        "remove": "all",
+        "power": 2,
+        "items": [
+          "graphite/5",
+          "tungsten/7"
+        ],
+        "liquid": {
+          "liquid": "nitrogen",
+          "amount": 2
+        }
+      },
+      "heatRequirement": 35,
+      "outputItem": {
+        "items": {
+          "item": "carbide",
+          "amount": 7
+        }
+      }
+    }
+  }
+}
