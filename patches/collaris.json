@@ -1,0 +1,36 @@
+{
+  "unit": {
+    "collaris": {
+      "abilities.+": {
+        "abilities.+": [
+          {
+            "type": "ShieldArcAbility",
+            "radius": 25,
+            "max": 980,
+            "regen": 0.2,
+            "cooldown": 120,
+            "angle": 100,
+            "angleOffset": 90,
+            "x": 0,
+            "y": 0,
+            "width": 5,
+            "chanceDeflect": -1
+          },
+          {
+            "type": "ShieldArcAbility",
+            "radius": 25,
+            "max": 980,
+            "regen": 0.2,
+            "cooldown": 120,
+            "angle": 100,
+            "angleOffset": 270,
+            "x": 0,
+            "y": 0,
+            "width": 5,
+            "chanceDeflect": -1
+          }
+        ]
+      }
+    }
+  }
+}

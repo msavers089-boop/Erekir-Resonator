@@ -4,31 +4,29 @@
       "abilities.+": [
         {
           "type": "ShieldArcAbility",
-          "region": "tecta-shield",
-          "radius": 45,
-          "angle": 82,
-          "regen": 0.75,
-          "cooldown": 480,
-          "max": 2500,
-          "x": 13,
+          "radius": 10,
+          "max": 500,
+          "regen": 0.2,
+          "cooldown": 60,
+          "angle": 100,
+          "angleOffset": 90,
+          "x": 0,
           "y": 0,
-          "width": 8,
-          "whenShooting": false,
-          "chanceDeflect": 1
+          "width": 5,
+          "chanceDeflect": -1
         },
         {
           "type": "ShieldArcAbility",
-          "region": "tecta-shield",
-          "radius": 45,
-          "angle": 82,
-          "regen": 0.75,
-          "cooldown": 480,
-          "max": 2500,
-          "x": -13,
+          "radius": 10,
+          "max": 500,
+          "regen": 0.2,
+          "cooldown": 60,
+          "angle": 100,
+          "angleOffset": 270,
+          "x": 0,
           "y": 0,
-          "width": 8,
-          "whenShooting": false,
-          "chanceDeflect": 1
+          "width": 5,
+          "chanceDeflect": -1
         }
       ]
     }

@@ -5,19 +5,19 @@
         "remove": "all",
         "power": 2,
         "items": [
-          "graphite/2",
-          "tungsten/4"
+          "graphite/5",
+          "tungsten/7"
         ],
         "liquid": {
           "liquid": "nitrogen",
-          "amount": 0.5
+          "amount": 2
         }
       },
-      "heatRequirement": 25,
+      "heatRequirement": 35,
       "outputItem": {
         "items": {
           "item": "carbide",
-          "amount": 6
+          "amount": 7
         }
       }
     }
